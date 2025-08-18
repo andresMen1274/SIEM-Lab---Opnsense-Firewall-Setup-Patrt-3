@@ -7,5 +7,10 @@ First we have to download os-sensei, os-sunnyvalley, and os-sensei-updater to ma
 
 Next we go through the zenarmor wizard to setup zenarmor. We must configure it to work with LAN and set it to routed mode with a native netmap driver.
 
-<img width="967" height="656" alt="image" src="https://github.com/user-attachments/assets/48a381d1-076d-4fe1-8547-5b089bd9830d" />
+<img width="966" height="663" alt="image" src="https://github.com/user-attachments/assets/1ce6e604-12b8-4b0f-85e5-65639f665545" />
 
+After the wizard has been setup then we can check if the wall if working properly.
+
+<img width="968" height="663" alt="image" src="https://github.com/user-attachments/assets/9dac9b47-c325-4457-9f16-d6614c495af4" />
+
+Then it just works! This concludes the next part of the opnsense firewall configuration.
